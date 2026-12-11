@@ -7,11 +7,26 @@ showPagination: false
 
 Emily and Eric, June 26, 2026. Click any photo to view it larger.
 
-## Wedding Video
+## Wedding Videos
 
 {{< weddingvideo "montage" "Montage" >}}
 
-Videos by Fitzner Productions. The rest are in the sections below, or [watch them all in the full gallery](https://gallery.fitznerproductions.com/theoleruds).
+<div class="video-grid">
+{{< weddingvideo "first-look" "First Look" >}}
+{{< weddingvideo "ceremony" "Ceremony" >}}
+{{< weddingvideo "introductions" "Introductions" >}}
+{{< weddingvideo "first-dance" "First Dance" >}}
+{{< weddingvideo "andie-speech" "Andie's Speech" >}}
+{{< weddingvideo "dan-matt-speech" "Dan and Matt's Speech" >}}
+{{< weddingvideo "anna-speech" "Anna's Speech" >}}
+{{< weddingvideo "father-daughter" "Father-Daughter Dance" >}}
+{{< weddingvideo "mother-son" "Mother-Son Dance" >}}
+{{< weddingvideo "cake-cutting" "Cake Cutting" >}}
+{{< weddingvideo "bouquet-toss" "Bouquet Toss" >}}
+{{< weddingvideo "dancing" "Dancing" >}}
+</div>
+
+Videos by Fitzner Productions. [Watch the full gallery](https://gallery.fitznerproductions.com/theoleruds).
 
 ## The Proposal: September 30, 2024
 
@@ -47,8 +62,6 @@ Videos by Fitzner Productions. The rest are in the sections below, or [watch the
 
 ## First Look
 
-{{< weddingvideo "first-look" "First Look" >}}
-
 {{< photos "first-look" >}}
 
 ## Wedding Party
@@ -65,8 +78,6 @@ Videos by Fitzner Productions. The rest are in the sections below, or [watch the
 
 ## Ceremony
 
-{{< weddingvideo "ceremony" "Ceremony" >}}
-
 {{< photos "ceremony" >}}
 
 ## Cocktail Hour & Group Photos
@@ -77,23 +88,13 @@ Videos by Fitzner Productions. The rest are in the sections below, or [watch the
 
 ### Grand Entrance
 
-{{< weddingvideo "introductions" "Introductions" >}}
-
 {{< photos "entrances" >}}
 
 ### First Dance
 
-{{< weddingvideo "first-dance" "First Dance" >}}
-
 {{< photos "first-dance" >}}
 
 ### Speeches
-
-{{< weddingvideo "andie-speech" "Andie's Speech" >}}
-
-{{< weddingvideo "dan-matt-speech" "Dan and Matt's Speech" >}}
-
-{{< weddingvideo "anna-speech" "Anna's Speech" >}}
 
 {{< photos "speeches" >}}
 
@@ -107,13 +108,9 @@ Videos by Fitzner Productions. The rest are in the sections below, or [watch the
 
 ### Parent Dances
 
-{{< weddingvideo "father-daughter" "Father-Daughter Dance" >}}
-
 {{< photos "parent-dances" >}}
 
 ### Dancing
-
-{{< weddingvideo "dancing" "Dancing" >}}
 
 {{< photos "party" >}}
 
