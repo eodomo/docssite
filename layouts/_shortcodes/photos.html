@@ -1,0 +1,15 @@
+{{- /* Photo grid + lightbox. Usage: photos "section" (a key in data/wedding_photos.json: [name, width, height]).
+       Files live outside git at /wedding-media/SECTION/NAME.jpg + NAME.thumb.webp (see compose.yml).
+       Styles and lightbox: partials/extend-head-uncached.html */ -}}
+{{- $dir := .Get 0 -}}
+{{- $photos := index hugo.Data.wedding_photos $dir -}}
+{{- if not $photos }}{{ errorf "photos: nothing for %q (%s)" $dir .Position }}{{ end -}}
+{{- $label := humanize $dir | title -}}
+<div class="photo-grid not-prose">
+{{- range $i, $p := $photos -}}
+  {{- $w := index $p 1 }}{{ $h := index $p 2 -}}
+  {{- $r := div (float $w) $h -}}
+  {{- $base := printf "wedding-media/%s/%s" $dir (index $p 0) | relURL -}}
+  <a href="{{ $base }}.jpg" style="flex: {{ printf "%.2f" $r }} 1 {{ printf "%.0f" (mul $r 180) }}px; aspect-ratio: {{ $w }}/{{ $h }}"><img class="nozoom" loading="lazy" decoding="async" width="{{ $w }}" height="{{ $h }}" src="{{ $base }}.thumb.webp" alt="{{ $label }}, photo {{ add $i 1 }}"></a>
+{{- end -}}
+</div>

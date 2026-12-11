@@ -1,0 +1,49 @@
+{{- /* Styles + lightbox for the photos shortcode */ -}}
+{{- if .HasShortcode "photos" }}
+<style>
+  .article-content:has(.photo-grid) { max-width: none; }
+  div:has(> .article-content .photo-grid) { max-width: 100%; flex: 1; }
+  .photo-grid { display: flex; flex-wrap: wrap; gap: 4px; margin: 1rem 0 2rem; }
+  .photo-grid::after { content: ""; flex: 1000 0 0; }
+  .photo-grid a { display: block; line-height: 0; }
+  .photo-grid img { width: 100%; height: 100%; object-fit: cover; margin: 0; border-radius: 2px; background: #8882; }
+  #lightbox { border: 0; padding: 0; margin: 0; width: 100vw; height: 100dvh; max-width: none; max-height: none; background: #000e; }
+  #lightbox img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; margin: 0; }
+  #lightbox button { position: absolute; z-index: 1; padding: 1rem; font-size: 2rem; line-height: 1; color: #fff; background: none; border: 0; cursor: pointer; text-shadow: 0 0 6px #000; }
+  #lightbox .x { top: 0; right: 0; } #lightbox .p { left: 0; top: 45%; } #lightbox .n { right: 0; top: 45%; }
+</style>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const links = [...document.querySelectorAll(".photo-grid a")];
+    const box = document.createElement("dialog");
+    box.id = "lightbox";
+    box.innerHTML = '<button class="x" aria-label="Close">&times;</button><button class="p" aria-label="Previous">&lsaquo;</button><button class="n" aria-label="Next">&rsaquo;</button><img class="nozoom" alt="">';
+    document.body.append(box);
+    const img = box.querySelector("img");
+    let i = 0, x0 = null;
+    const show = (k) => {
+      i = (k + links.length) % links.length;
+      img.src = links[i].href;
+      img.alt = links[i].firstElementChild.alt;
+      for (const d of [1, -1]) new Image().src = links[(i + d + links.length) % links.length].href;
+    };
+    document.addEventListener("click", (e) => {
+      const a = e.target.closest(".photo-grid a");
+      if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault();
+      show(links.indexOf(a));
+      box.showModal();
+    });
+    box.querySelector(".p").onclick = () => show(i - 1);
+    box.querySelector(".n").onclick = () => show(i + 1);
+    box.onclick = (e) => { if (e.target === box || e.target === img || e.target.className === "x") box.close(); };
+    box.onkeydown = (e) => { if (e.key === "ArrowLeft") show(i - 1); if (e.key === "ArrowRight") show(i + 1); };
+    box.ontouchstart = (e) => { x0 = e.touches.length === 1 ? e.touches[0].clientX : null; };
+    box.ontouchend = (e) => {
+      const d = x0 === null ? 0 : e.changedTouches[0].clientX - x0;
+      if (Math.abs(d) > 50) { e.preventDefault(); show(i - Math.sign(d)); }
+    };
+    box.addEventListener("close", () => links[i].scrollIntoView({ block: "nearest" }));
+  });
+</script>
+{{- end }}
