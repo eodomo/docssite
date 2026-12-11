@@ -36,21 +36,31 @@ Videos by Fitzner Productions. [Watch the full gallery](https://gallery.fitznerp
 
 ## Engagement Shoot: October 19, 2024
 
+*Photos by Perceptions Photography*
+
 {{< photos "engagement-2024" >}}
 
 ## Engagement Shoot: May 12, 2025
+
+*Photos by Perceptions Photography*
 
 {{< photos "engagement-2025" >}}
 
 ## Bridal Shower: May 2, 2026
 
+*Photos by Perceptions Photography*
+
 {{< photos "bridal-shower" >}}
 
 ## Details
 
+*Photos by Perceptions Photography*
+
 {{< photos "details" >}}
 
 ## Getting Ready
+
+*Photos by Perceptions Photography*
 
 ### Emily
 
@@ -62,29 +72,43 @@ Videos by Fitzner Productions. [Watch the full gallery](https://gallery.fitznerp
 
 ## First Look
 
+*Photos by Perceptions Photography*
+
 {{< photos "first-look" >}}
 
 ## Wedding Party
+
+*Photos by Perceptions Photography*
 
 {{< photos "wedding-party" >}}
 
 ## Family Portraits
 
+*Photos by Perceptions Photography*
+
 {{< photos "family" >}}
 
 ## Couple Portraits
+
+*Photos by Perceptions Photography*
 
 {{< photos "couple" >}}
 
 ## Ceremony
 
+*Photos by Perceptions Photography*
+
 {{< photos "ceremony" >}}
 
 ## Cocktail Hour & Group Photos
 
+*Photos by Perceptions Photography*
+
 {{< photos "cocktail-hour" >}}
 
 ## Reception
+
+*Photos by Perceptions Photography*
 
 ### Grand Entrance
 
